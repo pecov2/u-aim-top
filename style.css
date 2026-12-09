@@ -17,7 +17,7 @@ header.top nav a{text-decoration:none;color:var(--mut)}header.top nav a:hover{co
 .site{position:relative;display:flex;flex-direction:column;gap:6px;min-height:260px;padding:30px 32px;border-radius:18px;background:var(--bg);color:var(--fg);text-decoration:none;background:var(--bg-c,var(--bg));overflow:hidden;transition:transform .25s,box-shadow .25s}
 .site{background:var(--bg)}
 .site[style]{background:var(--bg)}
-.site-aim{background:#0b0d10}
+.site-aim{background:#FFD84D}
 .site-myon{background:#f5c2d6}
 .site-en{background:#dfe7f2}
 .site-travel{background:#e8efe2}
@@ -28,7 +28,7 @@ a.site:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.14)}
 .site-myon .site-t{font-family:var(--hd);font-weight:900}
 .site-d{font-size:.92rem;opacity:.85;max-width:30em}
 .site-go{font-family:var(--en);font-weight:700;font-size:.86rem;margin-top:10px}
-.site-aim{color:#e8eaed}.site-aim .site-t,.site-aim .site-go{color:#c6ff3d}
+.site-aim{color:#1E1F24}
 .site-myon{color:#2a2321}
 .site-en{color:#1f3a5f}.site-travel{color:#2f4a2a}
 .soon{opacity:.75}
