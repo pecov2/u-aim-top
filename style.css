@@ -17,7 +17,7 @@ header.top nav a{text-decoration:none;color:var(--mut)}header.top nav a:hover{co
 .site{position:relative;display:flex;flex-direction:column;gap:6px;min-height:260px;padding:30px 32px;border-radius:18px;background:var(--bg);color:var(--fg);text-decoration:none;background:var(--bg-c,var(--bg));overflow:hidden;transition:transform .25s,box-shadow .25s}
 .site{background:var(--bg)}
 .site[style]{background:var(--bg)}
-.site-aim{background:#FFD84D}
+.site-aim{background:#F4F2EE;border:1px solid #17181C}
 .site-myon{background:#f5c2d6}
 .site-en{background:#dfe7f2}
 .site-travel{background:#e8efe2}

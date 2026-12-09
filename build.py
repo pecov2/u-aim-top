@@ -24,7 +24,7 @@ SITE = {
 }
 # サイト: (キー, 名前, ひとこと, 説明, URL, 色, 文字色)
 SITES = [
-    ("aim", "AIM UNIVERSITY", "FPS × PC設定", "撃ち勝つ環境は、設定で作る。PC設定・回線・デバイスを、勝ちに直結する順番で。", "https://aim.u-aim.com/", "#FFD84D", "#1E1F24"),
+    ("aim", "AIM UNIVERSITY", "FPS × PC設定", "撃ち勝つ環境は、設定で作る。PC設定・回線・デバイスを、勝ちに直結する順番で。", "https://aim.u-aim.com/", "#F4F2EE", "#17181C"),
     ("myon", "Myon ミュオン", "宇宙・自然・神話・こころ", "世界は、思ったより不思議。日常をちょっと面白くする知識マガジン。", "https://spirit.u-aim.com/", "#f5c2d6", "#2a2321"),
     ("en", "English", "英語", "準備中です。", "", "#dfe7f2", "#1f3a5f"),
     ("travel", "Travel", "旅行", "準備中です。", "", "#e8efe2", "#2f4a2a"),
