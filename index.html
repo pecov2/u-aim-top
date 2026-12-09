@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U-AIM｜好きなことを、深く。</title>
+<meta name="description" content="U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。">
+<link rel="canonical" href="https://u-aim.com/">
+<meta property="og:title" content="U-AIM｜好きなことを、深く。">
+<meta property="og:description" content="U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://u-aim.com/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
+<script>
+(async()=>{
+  const box=document.getElementById('feed');if(!box)return;
+  const feeds=JSON.parse(box.dataset.feeds);
+  const all=[];
+  await Promise.all(feeds.map(async([key,name,url,bg,fg])=>{
+    try{
+      const r=await fetch(url+'feed.xml',{cache:'no-cache'});if(!r.ok)return;
+      const x=new DOMParser().parseFromString(await r.text(),'text/xml');
+      x.querySelectorAll('item').forEach((it,i)=>{if(i>=8)return;
+        all.push({key,name,bg,fg,title:it.querySelector('title')?.textContent||'',link:it.querySelector('link')?.textContent||'',
+          date:new Date(it.querySelector('pubDate')?.textContent||0),desc:it.querySelector('description')?.textContent||''});});
+    }catch(e){}
+  }));
+  if(!all.length){box.innerHTML='<p class="feed-empty">新着記事を読み込めませんでした。各サイトから記事をご覧ください。</p>';return;}
+  all.sort((a,b)=>b.date-a.date);
+  const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  box.innerHTML=all.slice(0,12).map(p=>`<a class="post" href="${esc(p.link)}"><span class="post-site" style="--bg:${p.bg};--fg:${p.fg}">${esc(p.name)}</span><span class="post-t">${esc(p.title)}</span><span class="post-d">${esc(p.desc.slice(0,70))}…</span><time>${p.date.getFullYear()}.${String(p.date.getMonth()+1).padStart(2,'0')}.${String(p.date.getDate()).padStart(2,'0')}</time></a>`).join('');
+})();
+</script></head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="/">U-AIM</a><nav><a href="/#sites">Sites</a><a href="/#latest">Latest</a><a href="/about/">About</a></nav></div></header>
+<main>
+<section class="hero"><div class="in">
+<p class="hero-k">U-AIM — independent media</p>
+<h1>好きなことを、深く。</h1>
+<p class="hero-d">U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。</p>
+</div></section>
+<section class="in" id="sites"><h2 class="h">Sites</h2><div class="sites"><a class="site site-aim" href="https://aim.u-aim.com/" style="--bg:#0b0d10;--fg:#c6ff3d"><span class="site-n">01</span><span class="site-k">FPS × PC設定</span><span class="site-t">AIM UNIVERSITY</span><span class="site-d">撃ち勝つ環境は、設定で作る。PC設定・回線・デバイスを、勝ちに直結する順番で。</span><span class="site-go">aim.u-aim.com →</span></a><a class="site site-myon" href="https://spirit.u-aim.com/" style="--bg:#f5c2d6;--fg:#2a2321"><span class="site-n">02</span><span class="site-k">宇宙・自然・神話・こころ</span><span class="site-t">Myon ミュオン</span><span class="site-d">世界は、思ったより不思議。日常をちょっと面白くする知識マガジン。</span><span class="site-go">spirit.u-aim.com →</span></a><div class="site site-en soon" style="--bg:#dfe7f2;--fg:#1f3a5f"><span class="site-n">03</span><span class="site-k">英語</span><span class="site-t">English</span><span class="site-d">準備中です。</span><span class="site-go">COMING SOON</span></div><div class="site site-travel soon" style="--bg:#e8efe2;--fg:#2f4a2a"><span class="site-n">04</span><span class="site-k">旅行</span><span class="site-t">Travel</span><span class="site-d">準備中です。</span><span class="site-go">COMING SOON</span></div></div></section>
+<section class="in" id="latest"><h2 class="h">Latest</h2><div class="feed" id="feed" data-feeds="[[&quot;aim&quot;, &quot;AIM UNIVERSITY&quot;, &quot;https://aim.u-aim.com/&quot;, &quot;#0b0d10&quot;, &quot;#c6ff3d&quot;], [&quot;myon&quot;, &quot;Myon ミュオン&quot;, &quot;https://spirit.u-aim.com/&quot;, &quot;#f5c2d6&quot;, &quot;#2a2321&quot;]]"><p class="feed-empty">読み込み中…</p></div></section>
+</main>
+<footer class="foot"><div class="in">
+<a class="logo" href="/">U-AIM</a>
+<ul><li><a href="https://aim.u-aim.com/">AIM UNIVERSITY</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li><li><a href="/about/">運営者情報</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/contact/">お問い合わせ</a></li></ul>
+<p>&copy; 2026 U-AIM</p>
+</div></footer>
+</body>
+</html>
