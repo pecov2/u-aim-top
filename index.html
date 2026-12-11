@@ -4,56 +4,181 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>U-AIM｜好きなことを、深く。</title>
-<meta name="description" content="U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。">
+<meta name="description" content="U-AIM は、テーマごとに小さな読みものサイトとアプリを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎ、外国語の学び直しまで。">
 <meta name="google-site-verification" content="je_pc231iBQYWUbg4uSlQ4kXUlQir4-WV-FEVbzVlks">
+<meta name="theme-color" content="#F1EEE6">
 <link rel="canonical" href="https://u-aim.com/">
 <meta property="og:title" content="U-AIM｜好きなことを、深く。">
-<meta property="og:description" content="U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。">
+<meta property="og:description" content="U-AIM は、テーマごとに小さな読みものサイトとアプリを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎ、外国語の学び直しまで。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://u-aim.com/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://u-aim.com/og.png">
+<meta property="og:site_name" content="U-AIM">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@900&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js')</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8050823753741478" crossorigin="anonymous"></script>
-<script>
-(async()=>{
-  const box=document.getElementById('feed');if(!box)return;
-  const feeds=JSON.parse(box.dataset.feeds);
-  const all=[];
-  await Promise.all(feeds.map(async([key,name,url,bg,fg])=>{
-    try{
-      const r=await fetch(url+'feed.xml',{cache:'no-cache'});if(!r.ok)return;
-      const x=new DOMParser().parseFromString(await r.text(),'text/xml');
-      x.querySelectorAll('item').forEach((it,i)=>{if(i>=8)return;
-        all.push({key,name,bg,fg,title:it.querySelector('title')?.textContent||'',link:it.querySelector('link')?.textContent||'',
-          date:new Date(it.querySelector('pubDate')?.textContent||0),desc:it.querySelector('description')?.textContent||''});});
-    }catch(e){}
-  }));
-  if(!all.length){box.innerHTML='<p class="feed-empty">新着記事を読み込めませんでした。各サイトから記事をご覧ください。</p>';return;}
-  all.sort((a,b)=>b.date-a.date);
-  const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  box.innerHTML=all.slice(0,12).map(p=>`<a class="post" href="${esc(p.link)}"><span class="post-site" style="--bg:${p.bg};--fg:${p.fg}">${esc(p.name)}</span><span class="post-t">${esc(p.title)}</span><span class="post-d">${esc(p.desc.slice(0,70))}…</span><time>${p.date.getFullYear()}.${String(p.date.getMonth()+1).padStart(2,'0')}.${String(p.date.getDate()).padStart(2,'0')}</time></a>`).join('');
-})();
-</script></head>
-<body>
-<header class="top"><div class="in"><a class="logo" href="/">U-AIM</a><nav><a href="/#sites">Sites</a><a href="/#latest">Latest</a><a href="/about/">About</a></nav></div></header>
-<main>
-<section class="hero"><div class="in">
-<p class="hero-k">U-AIM — independent media</p>
-<h1>好きなことを、深く。</h1>
-<p class="hero-d">U-AIM は、テーマごとに小さな読みものサイトを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎまで。</p>
-</div></section>
-<section class="in" id="sites"><h2 class="h">Sites</h2><div class="sites"><a class="site site-aim" href="https://aim.u-aim.com/" style="--bg:#F4F2EE;--fg:#17181C"><span class="site-n">01</span><span class="site-k">FPS × PC設定</span><span class="site-t">AIM UNIVERSITY</span><span class="site-d">撃ち勝つ環境は、設定で作る。PC設定・回線・デバイスを、勝ちに直結する順番で。</span><span class="site-go">aim.u-aim.com →</span></a><a class="site site-myon" href="https://spirit.u-aim.com/" style="--bg:#f5c2d6;--fg:#2a2321"><span class="site-n">02</span><span class="site-k">宇宙・自然・神話・こころ</span><span class="site-t">Myon ミュオン</span><span class="site-d">世界は、思ったより不思議。日常をちょっと面白くする知識マガジン。</span><span class="site-go">spirit.u-aim.com →</span></a><div class="site site-en soon" style="--bg:#dfe7f2;--fg:#1f3a5f"><span class="site-n">03</span><span class="site-k">英語</span><span class="site-t">English</span><span class="site-d">準備中です。</span><span class="site-go">COMING SOON</span></div><div class="site site-travel soon" style="--bg:#e8efe2;--fg:#2f4a2a"><span class="site-n">04</span><span class="site-k">旅行</span><span class="site-t">Travel</span><span class="site-d">準備中です。</span><span class="site-go">COMING SOON</span></div></div></section>
-<section class="in" id="latest"><h2 class="h">Latest</h2><div class="feed" id="feed" data-feeds="[[&quot;aim&quot;, &quot;AIM UNIVERSITY&quot;, &quot;https://aim.u-aim.com/&quot;, &quot;#F4F2EE&quot;, &quot;#17181C&quot;], [&quot;myon&quot;, &quot;Myon ミュオン&quot;, &quot;https://spirit.u-aim.com/&quot;, &quot;#f5c2d6&quot;, &quot;#2a2321&quot;]]"><p class="feed-empty">読み込み中…</p></div></section>
+</head>
+<body class="home">
+<a class="skip" href="#main">本文へ</a>
+<header class="top"><div class="in">
+<a class="logo" href="/" aria-label="U-AIM トップ"><svg class="logo-m" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1v6M12 17v6M1 12h6M17 12h6" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.4" fill="var(--hot)"/></svg><span>U-AIM</span></a>
+<nav aria-label="メイン"><a href="/#sites">Sites</a><a href="/#software">Software</a><a href="/#latest">Latest</a><a href="/about/">About</a></nav>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-t">
+<div class="in hero-top"><p class="eyebrow">Independent media &amp; tools</p><p class="hero-coord" aria-hidden="true">X 0000  Y 0000</p></div>
+<div class="in"><h1 class="hero-t" id="hero-t"><span class="sr">好きなことを、深く。</span><span class="hero-chars" aria-hidden="true"><span class="ln"><span class="seg"><i style="--d:0">好</i><i style="--d:1">き</i><i style="--d:2">な</i></span><span class="seg"><i style="--d:3">こ</i><i style="--d:4">と</i><i style="--d:5">を</i><i style="--d:6">、</i></span></span><span class="ln"><span class="seg"><i style="--d:7">深</i><i style="--d:8">く</i><i style="--d:9">。</i></span></span></span><span class="scope" aria-hidden="true"><span class="scope-in"><span class="hero-chars"><span class="ln"><span class="seg"><i style="--d:0">好</i><i style="--d:1">き</i><i style="--d:2">な</i></span><span class="seg"><i style="--d:3">こ</i><i style="--d:4">と</i><i style="--d:5">を</i><i style="--d:6">、</i></span></span><span class="ln"><span class="seg"><i style="--d:7">深</i><i style="--d:8">く</i><i style="--d:9">。</i></span></span></span></span></span></h1></div>
+<div class="in hero-foot">
+<p class="hero-d">U-AIM は、テーマごとに小さな読みものサイトとアプリを運営しています。FPS のための PC 設定から、宇宙や神話のふしぎ、外国語の学び直しまで。</p>
+<ul class="hero-stats"><li><b>04</b><span>Sites</span></li><li><b>01</b><span>Software</span></li><li><b>Daily</b><span>毎日更新</span></li></ul>
+<a class="hero-go" href="#sites"><span>Explore</span><span class="arr" aria-hidden="true">↓</span></a>
+</div>
+<div class="reticle" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width="1"/><circle class="ret-o" cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 8"/><path d="M60 4v30M60 86v30M4 60h30M86 60h30" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="60" r="2.5" fill="currentColor"/></svg></div>
+</section>
+<div class="mq" aria-hidden="true"><div class="mq-in"><span>PC設定</span><span class="mq-dot" aria-hidden="true">✳</span><span>Ping</span><span class="mq-dot" aria-hidden="true">✳</span><span>宇宙</span><span class="mq-dot" aria-hidden="true">✳</span><span>神話</span><span class="mq-dot" aria-hidden="true">✳</span><span>英語</span><span class="mq-dot" aria-hidden="true">✳</span><span>韓国語</span><span class="mq-dot" aria-hidden="true">✳</span><span>詰将棋</span><span class="mq-dot" aria-hidden="true">✳</span><span>回線</span><span class="mq-dot" aria-hidden="true">✳</span><span>こころ</span><span class="mq-dot" aria-hidden="true">✳</span><span>中国語</span><span class="mq-dot" aria-hidden="true">✳</span><span>マウス感度</span><span class="mq-dot" aria-hidden="true">✳</span><span>星座</span><span class="mq-dot" aria-hidden="true">✳</span><span>PC設定</span><span class="mq-dot" aria-hidden="true">✳</span><span>Ping</span><span class="mq-dot" aria-hidden="true">✳</span><span>宇宙</span><span class="mq-dot" aria-hidden="true">✳</span><span>神話</span><span class="mq-dot" aria-hidden="true">✳</span><span>英語</span><span class="mq-dot" aria-hidden="true">✳</span><span>韓国語</span><span class="mq-dot" aria-hidden="true">✳</span><span>詰将棋</span><span class="mq-dot" aria-hidden="true">✳</span><span>回線</span><span class="mq-dot" aria-hidden="true">✳</span><span>こころ</span><span class="mq-dot" aria-hidden="true">✳</span><span>中国語</span><span class="mq-dot" aria-hidden="true">✳</span><span>マウス感度</span><span class="mq-dot" aria-hidden="true">✳</span><span>星座</span><span class="mq-dot" aria-hidden="true">✳</span></div></div>
+<section class="sec mani" aria-label="U-AIM について"><div class="in mani-g"><p class="eyebrow"><span class="idx">(00)</span> About</p><p class="mani-t"><span class="sr">U-AIM は、好きなことを深く掘るための、小さなメディアの集まりです。FPS の設定、宇宙と神話、外国語、ブラウザのアプリ。テーマごとにサイトを分けて、毎日すこしずつ育てています。</span><span aria-hidden="true"><i>U</i><i>-</i><i>A</i><i>I</i><i>M</i><i> </i><i>は</i><i>、</i><i>好</i><i>き</i><i>な</i><i>こ</i><i>と</i><i>を</i><i>深</i><i>く</i><i>掘</i><i>る</i><i>た</i><i>め</i><i>の</i><i>、</i><i>小</i><i>さ</i><i>な</i><i>メ</i><i>デ</i><i>ィ</i><i>ア</i><i>の</i><i>集</i><i>ま</i><i>り</i><i>で</i><i>す</i><i>。</i><i>F</i><i>P</i><i>S</i><i> </i><i>の</i><i>設</i><i>定</i><i>、</i><i>宇</i><i>宙</i><i>と</i><i>神</i><i>話</i><i>、</i><i>外</i><i>国</i><i>語</i><i>、</i><i>ブ</i><i>ラ</i><i>ウ</i><i>ザ</i><i>の</i><i>ア</i><i>プ</i><i>リ</i><i>。</i><i>テ</i><i>ー</i><i>マ</i><i>ご</i><i>と</i><i>に</i><i>サ</i><i>イ</i><i>ト</i><i>を</i><i>分</i><i>け</i><i>て</i><i>、</i><i>毎</i><i>日</i><i>す</i><i>こ</i><i>し</i><i>ず</i><i>つ</i><i>育</i><i>て</i><i>て</i><i>い</i><i>ま</i><i>す</i><i>。</i></span></p></div></section>
+<section class="sec" id="sites" aria-labelledby="sites-t">
+<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(01)</span> Index</p><h2 class="sec-t" id="sites-t">Sites<em>&amp; apps</em></h2><p class="sec-d">読みものサイトが 3 つと、ブラウザで使えるアプリ集。それぞれのテーマを、ひとつずつ深く。</p></div>
+<ol class="in index"><li class="rv"><a class="row row-aim" href="https://aim.u-aim.com/" style="--ac:#FF5A1F;--abg:#17181C;--afg:#F4F2EE" data-art><span class="row-n">01</span><span class="row-t">AIM UNIVERSITY</span><span class="row-k"><span class="row-en">Settings for winning</span>FPS × PC設定</span><span class="row-d">撃ち勝つ環境は、設定で作る。PC設定・回線・デバイスを、勝ちに直結する順番で。</span><span class="row-u">aim.u-aim.com<span aria-hidden="true"> ↗</span></span><span class="row-art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#17181C"/>
+<g fill="none" stroke="#F4F2EE" stroke-width="1.5"><circle cx="200" cy="150" r="104" opacity=".18"/><circle cx="200" cy="150" r="70" opacity=".35"/><circle cx="200" cy="150" r="36"/>
+<path d="M200 20v80M200 200v80M40 150h120M240 150h120"/></g>
+<g stroke="#F4F2EE" stroke-width="1" opacity=".35"><path d="M20 284v8"/><path d="M40 284v8"/><path d="M60 284v8"/><path d="M80 284v8"/><path d="M100 284v8"/><path d="M120 284v8"/><path d="M140 284v8"/><path d="M160 284v8"/><path d="M180 284v8"/><path d="M200 284v8"/><path d="M220 284v8"/><path d="M240 284v8"/><path d="M260 284v8"/><path d="M280 284v8"/><path d="M300 284v8"/><path d="M320 284v8"/><path d="M340 284v8"/><path d="M360 284v8"/><path d="M380 284v8"/></g>
+<circle cx="200" cy="150" r="7" fill="#FF5A1F"/><circle cx="200" cy="150" r="18" fill="none" stroke="#FF5A1F" stroke-width="2"/>
+<text x="24" y="40" fill="#F4F2EE" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2">PING 08ms</text>
+<text x="376" y="40" fill="#FF5A1F" text-anchor="end" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2">240Hz</text></svg></span></a></li><li class="rv"><a class="row row-myon" href="https://spirit.u-aim.com/" style="--ac:#D985A5;--abg:#D985A5;--afg:#2A2321" data-art><span class="row-n">02</span><span class="row-t">Myon ミュオン</span><span class="row-k"><span class="row-en">A magazine of wonder</span>宇宙・自然・神話・こころ</span><span class="row-d">世界は、思ったより不思議。日常をちょっと面白くする知識マガジン。</span><span class="row-u">spirit.u-aim.com<span aria-hidden="true"> ↗</span></span><span class="row-art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#D985A5"/>
+<circle cx="268" cy="118" r="70" fill="#F5D66D"/><circle cx="268" cy="118" r="70" fill="none" stroke="#2A2321" stroke-width="2"/>
+<path d="M-10 214C60 160 110 262 190 210S320 150 410 200V300H-10Z" fill="#F4EBD5" stroke="#2A2321" stroke-width="2"/>
+<path d="M-10 250C70 205 120 290 200 248S330 200 410 238" fill="none" stroke="#E87950" stroke-width="10"/>
+<g fill="#2A2321"><path d="M80 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M130 120l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M350 40l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<circle cx="56" cy="138" r="4" fill="#2A2321"/></svg></span></a></li><li class="rv"><a class="row row-lang" href="https://lang.u-aim.com/" style="--ac:#2F5BD3;--abg:#FBF7EE;--afg:#1E2433" data-art><span class="row-n">03</span><span class="row-t">ことばラボ</span><span class="row-k"><span class="row-en">Kotoba Lab</span>外国語の学び直し</span><span class="row-d">英語・韓国語・中国語・スペイン語…。大人の学び直しのための、ことばの教科書。単語クイズや聞き取りパズルも。</span><span class="row-u">lang.u-aim.com<span aria-hidden="true"> ↗</span></span><span class="row-art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#FBF7EE"/>
+<g stroke="#1E2433" stroke-width="1" opacity=".12"><path d="M0 30h400"/><path d="M0 60h400"/><path d="M0 90h400"/><path d="M0 120h400"/><path d="M0 150h400"/><path d="M0 180h400"/><path d="M0 210h400"/><path d="M0 240h400"/><path d="M0 270h400"/></g>
+<path d="M48 60h150a20 20 0 0 1 20 20v62a20 20 0 0 1-20 20H104l-30 26v-26H48a20 20 0 0 1-20-20V80a20 20 0 0 1 20-20z" fill="#2F5BD3"/>
+<text x="123" y="132" text-anchor="middle" fill="#FBF7EE" font-family="Inter Tight,sans-serif" font-weight="800" font-size="52">Hello</text>
+<path d="M352 130H220a20 20 0 0 0-20 20v58a20 20 0 0 0 20 20h86l28 24v-24h18a20 20 0 0 0 20-20v-58a20 20 0 0 0-20-20z" fill="#fff" stroke="#1E2433" stroke-width="2"/>
+<text x="286" y="191" text-anchor="middle" fill="#1E2433" font-family="Zen Kaku Gothic New,sans-serif" font-weight="900" font-size="30">こんにちは</text>
+<g font-family="sans-serif" font-weight="700" font-size="22"><circle cx="300" cy="66" r="26" fill="#D9465B"/><text x="300" y="74" text-anchor="middle" fill="#fff">가</text>
+<circle cx="356" cy="76" r="20" fill="#C8402B"/><text x="356" y="83" text-anchor="middle" fill="#fff" font-size="18">你</text>
+<circle cx="70" cy="240" r="22" fill="#E7B53C"/><text x="70" y="248" text-anchor="middle" fill="#1E2433" font-size="20">ñ</text></g></svg></span></a></li><li class="rv"><a class="row row-app" href="https://app.u-aim.com/" style="--ac:#2E9E6B;--abg:#1E2433;--afg:#F1EEE6" data-art><span class="row-n">04</span><span class="row-t">Apps</span><span class="row-k"><span class="row-en">Small web apps</span>ブラウザで使うアプリ集</span><span class="row-d">インストールなしで、ブラウザですぐ使える小さなアプリ集。詰将棋、マウス診断、手相など 40 本以上。</span><span class="row-u">app.u-aim.com<span aria-hidden="true"> ↗</span></span><span class="row-art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#1E2433"/>
+<g><rect x="40" y="38" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="124" y="38" width="72" height="72" rx="16" fill="#2E9E6B"/><rect x="208" y="38" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="292" y="38" width="72" height="72" rx="16" fill="#FF5A1F"/><rect x="40" y="122" width="72" height="72" rx="16" fill="#2F5BD3"/><rect x="124" y="122" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="208" y="122" width="72" height="72" rx="16" fill="#F5D66D"/><rect x="292" y="122" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="40" y="206" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="124" y="206" width="72" height="72" rx="16" fill="#D985A5"/><rect x="208" y="206" width="72" height="72" rx="16" fill="#F1EEE6"/><rect x="292" y="206" width="72" height="72" rx="16" fill="#2E9E6B"/></g>
+<path d="M200 128l22 8 6 50h-56l6-50z" fill="#E9C98B" stroke="#1E2433" stroke-width="2"/>
+<text x="200" y="174" text-anchor="middle" fill="#1E2433" font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="24">王</text></svg></span></a></li><li class="rv"><div class="row row-travel soon" style="--ac:#8A8A80;--abg:#E6E2D8;--afg:#121214"><span class="row-n">05</span><span class="row-t">Travel</span><span class="row-k"><span class="row-en">Coming next</span>旅行</span><span class="row-d">準備中です。</span><span class="row-u">Coming soon</span></div></li></ol>
+<div class="peek" aria-hidden="true"></div>
+</section>
+<section class="sec tuner" id="software" aria-labelledby="sw-t">
+<div class="in tuner-g">
+<div class="tuner-txt rv"><p class="eyebrow"><span class="idx">(02)</span> Software</p><h2 class="sec-t" id="sw-t">AIM TUNER</h2>
+<p class="tuner-lead">ゲームの前に、PC の設定をまとめて診断。</p><p class="tuner-d">リフレッシュレート・メモリ速度・電源プラン・マウス加速など、ゲームに関わる Windows の設定を 20 項目まとめて診断。回線の遅延・揺れ・パケットロスも測れます。診断と回線テストは無料、変えた設定はいつでも元に戻せます。</p>
+<p class="tuner-cta"><a class="btn" href="https://aim.u-aim.com/archives/2776/">AIM TUNER を見る<span aria-hidden="true">→</span></a><span class="tuner-note">Windows 用 · 診断は無料</span></p></div>
+<div class="tuner-ui rv" aria-hidden="true"><div class="win"><div class="win-bar"><i></i><i></i><i></i><span>AIM TUNER — 診断</span></div>
+<div class="win-b"><div class="gauge"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="10"/><circle class="g-arc" cx="60" cy="60" r="50" fill="none" stroke="var(--hot)" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="90 100" transform="rotate(-90 60 60)"/></svg><b>18<small>/20</small></b><span>項目 OK</span></div>
+<ul class="checks"><li style="--w:1"><span>リフレッシュレート</span><span class="bar"><i></i></span><b class="">OK</b></li><li style="--w:0.55"><span>電源プラン</span><span class="bar"><i></i></span><b class="warn">要確認</b></li><li style="--w:1"><span>マウス加速</span><span class="bar"><i></i></span><b class="">OK</b></li><li style="--w:0.9"><span>メモリ速度</span><span class="bar"><i></i></span><b class="">OK</b></li><li style="--w:1"><span>Game Mode</span><span class="bar"><i></i></span><b class="">OK</b></li><li style="--w:0.8"><span>回線の揺れ</span><span class="bar"><i></i></span><b class="">4ms</b></li></ul></div></div></div>
+</div>
+</section>
+<section class="sec" id="latest" aria-labelledby="latest-t">
+<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(03)</span> Journal</p><h2 class="sec-t" id="latest-t">Latest<em>from the sites</em></h2>
+<div class="chips" role="group" aria-label="サイトで絞りこむ" hidden><button class="chip" type="button" data-k="all" aria-pressed="true">All</button><button class="chip" type="button" data-k="aim" aria-pressed="false" style="--ac:#FF5A1F">AIM UNIVERSITY</button><button class="chip" type="button" data-k="myon" aria-pressed="false" style="--ac:#D985A5">Myon ミュオン</button><button class="chip" type="button" data-k="lang" aria-pressed="false" style="--ac:#2F5BD3">ことばラボ</button></div></div>
+<div class="in"><div class="feed" id="feed" aria-live="polite" data-feeds="[[&quot;aim&quot;, &quot;AIM UNIVERSITY&quot;, &quot;https://aim.u-aim.com/&quot;, &quot;#FF5A1F&quot;], [&quot;myon&quot;, &quot;Myon ミュオン&quot;, &quot;https://spirit.u-aim.com/&quot;, &quot;#D985A5&quot;], [&quot;lang&quot;, &quot;ことばラボ&quot;, &quot;https://lang.u-aim.com/&quot;, &quot;#2F5BD3&quot;]]"><p class="feed-empty">読み込み中…</p></div></div>
+</section>
 </main>
-<footer class="foot"><div class="in">
-<a class="logo" href="/">U-AIM</a>
-<ul><li><a href="https://aim.u-aim.com/">AIM UNIVERSITY</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li><li><a href="/about/">運営者情報</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/contact/">お問い合わせ</a></li></ul>
-<p>&copy; 2026 U-AIM</p>
-</div></footer>
-</body>
+<footer class="foot">
+<div class="in foot-g">
+<div class="foot-c"><p class="foot-h">Sites</p><ul><li><a href="https://aim.u-aim.com/">AIM UNIVERSITY</a></li><li><a href="https://spirit.u-aim.com/">Myon ミュオン</a></li><li><a href="https://lang.u-aim.com/">ことばラボ</a></li><li><a href="https://app.u-aim.com/">Apps</a></li></ul></div>
+<div class="foot-c"><p class="foot-h">Software</p><ul><li><a href="https://aim.u-aim.com/archives/2776/">AIM TUNER</a></li></ul></div>
+<div class="foot-c"><p class="foot-h">Info</p><ul><li><a href="/about/">運営者情報</a></li><li><a href="/privacy/">プライバシーポリシー</a></li><li><a href="/contact/">お問い合わせ</a></li></ul></div>
+<div class="foot-c foot-r"><a class="totop" href="#main">Back to top <span aria-hidden="true">↑</span></a></div>
+</div>
+<div class="in"><p class="foot-word" aria-hidden="true">U-AIM</p></div>
+<div class="in foot-b"><p>&copy; 2026 U-AIM</p><p class="foot-tag">好きなことを、深く。</p></div>
+</footer>
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer: fine)').matches;
+
+/* ---- reveal ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* ---- hero: the reticle is a scope; inside it the words are magnified ---- */
+const hero=$('.hero'),ret=$('.reticle'),coord=$('.hero-coord'),ht=$('.hero-t'),scope=$('.scope');
+if(hero&&ret&&!calm){
+  let tx=0,ty=0,x=-200,y=-200,user=false,t0=performance.now(),vis=true,raf=0;
+  hero.classList.add('live');
+  // 誰も触っていないときは、照準が文字を一つずつ狙っていく
+  const cs=$$('.hero-t > .hero-chars i'),order=[0,4,8,2,6,9,3,1,7,5];let k=0,next=0;
+  const idle=t=>{if(t>next){k=(k+1)%order.length;next=t+1500}
+    const b=hero.getBoundingClientRect(),r=(cs[order[k]%cs.length]||ht).getBoundingClientRect();
+    return [r.left+r.width/2-b.left,r.top+r.height/2-b.top]};
+  hero.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const b=hero.getBoundingClientRect();tx=e.clientX-b.left;ty=e.clientY-b.top;user=true;hero.classList.add('aiming')});
+  hero.addEventListener('pointerleave',()=>{user=false;hero.classList.remove('aiming')});
+  hero.addEventListener('pointerdown',e=>{const b=hero.getBoundingClientRect(),r=document.createElement('span');r.className='hit';r.style.left=(e.clientX-b.left)+'px';r.style.top=(e.clientY-b.top)+'px';hero.appendChild(r);setTimeout(()=>r.remove(),700)});
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!raf)raf=requestAnimationFrame(loop)}).observe(hero);
+  const loop=t=>{raf=0;if(!vis)return;
+    if(!user){[tx,ty]=idle(t-t0)}
+    if(x<-100){x=tx;y=ty}
+    x+=(tx-x)*(user?.2:.07);y+=(ty-y)*(user?.2:.07);
+    ret.style.transform=`translate3d(${x}px,${y}px,0)`;
+    if(coord)coord.textContent=`X ${String(Math.max(0,Math.round(x))).padStart(4,'0')}  Y ${String(Math.max(0,Math.round(y))).padStart(4,'0')}`;
+    if(scope){const b=hero.getBoundingClientRect(),h=ht.getBoundingClientRect();
+      scope.style.setProperty('--sr',(ret.offsetWidth*.43)+'px');scope.style.setProperty('--sx',(x-(h.left-b.left)+160)+'px');scope.style.setProperty('--sy',(y-(h.top-b.top)+160)+'px')}
+    raf=requestAnimationFrame(loop)};
+  raf=requestAnimationFrame(loop);
+}
+
+/* ---- manifesto: words darken as you scroll ---- */
+const mt=$$('.mani-t [aria-hidden] i');
+if(mt.length&&!calm){
+  const sec=$('.mani');let ticking=false;
+  const upd=()=>{ticking=false;const r=sec.getBoundingClientRect(),vh=innerHeight;
+    const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height*.9)));const n=Math.round(p*mt.length);
+    mt.forEach((c,i)=>c.classList.toggle('lit',i<n))};
+  addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});upd();
+}
+
+/* ---- sites: a preview follows the pointer ---- */
+const peek=$('.peek');
+if(peek&&fine&&!calm){
+  let px=0,py=0,qx=0,qy=0,on=false,raf=0;
+  const step=()=>{qx+=(px-qx)*.18;qy+=(py-qy)*.18;peek.style.transform=`translate3d(${qx}px,${qy}px,0)`;raf=on||Math.abs(px-qx)>.5?requestAnimationFrame(step):0};
+  $$('.row[data-art]').forEach(a=>{
+    a.addEventListener('pointerenter',e=>{peek.innerHTML=$('.row-art',a).innerHTML;peek.classList.add('on');on=true;if(!qx){qx=e.clientX;qy=e.clientY}if(!raf)raf=requestAnimationFrame(step)});
+    a.addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY});
+    a.addEventListener('pointerleave',()=>{peek.classList.remove('on');on=false});
+  });
+}
+
+/* ---- latest posts from each site ---- */
+const box=$('#feed');
+if(box){
+  const feeds=JSON.parse(box.dataset.feeds),all=[];
+  const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fmt=d=>`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
+  let cur='all';
+  const draw=()=>{
+    const list=all.filter(p=>cur==='all'||p.key===cur).slice(0,9);
+    box.innerHTML=list.map((p,i)=>`<a class="post" href="${esc(p.link)}" style="--ac:${p.ac}"><span class="post-n">${String(i+1).padStart(2,'0')}</span><span class="post-site">${esc(p.name)}</span><span class="post-b"><span class="post-t">${esc(p.title)}</span><span class="post-d">${esc(p.desc.slice(0,80))}…</span></span><time datetime="${p.date.toISOString()}">${fmt(p.date)}</time><span class="post-go" aria-hidden="true">↗</span></a>`).join('')||'<p class="feed-empty">まだ記事がありません。</p>';
+  };
+  Promise.all(feeds.map(async([key,name,url,ac])=>{
+    try{const r=await fetch(url+'feed.xml',{cache:'no-cache'});if(!r.ok)return;
+      const x=new DOMParser().parseFromString(await r.text(),'text/xml');
+      x.querySelectorAll('item').forEach((it,i)=>{if(i>=9)return;
+        all.push({key,name,ac,title:it.querySelector('title')?.textContent||'',link:it.querySelector('link')?.textContent||'',
+          date:new Date(it.querySelector('pubDate')?.textContent||0),desc:(it.querySelector('description')?.textContent||'').replace(/<[^>]+>/g,'')});});
+    }catch(e){}
+  })).then(()=>{
+    if(!all.length){box.innerHTML='<p class="feed-empty">新着記事を読み込めませんでした。各サイトから記事をご覧ください。</p>';return}
+    all.sort((a,b)=>b.date-a.date);draw();
+    $$('.chip').forEach(b=>b.addEventListener('click',()=>{cur=b.dataset.k;$$('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));draw()}));
+    $('.chips')?.removeAttribute('hidden');
+  });
+}
+})();
+</script></body>
 </html>
