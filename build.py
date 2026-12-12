@@ -95,12 +95,10 @@ ART = {
 <circle cx="324" cy="78" r="30" fill="#C23A20"/><text x="324" y="89" text-anchor="middle" fill="#F1ECE2" font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="30">詰</text>
 <text x="36" y="270" fill="#1B1814" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2" opacity=".7">388 + 105</text></svg>""",
     "app": """<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#1E2433"/>
-<g>""" + "".join(
-        f'<rect x="{40+c*84}" y="{38+r*84}" width="72" height="72" rx="16" fill="{col}"/>'
-        for r, row in enumerate([["#F1EEE6", "#2E9E6B", "#F1EEE6", "#FF5A1F"], ["#2F5BD3", "#F1EEE6", "#F5D66D", "#F1EEE6"], ["#F1EEE6", "#D985A5", "#F1EEE6", "#2E9E6B"]])
-        for c, col in enumerate(row)) + """</g>
-<path d="M200 128l22 8 6 50h-56l6-50z" fill="#E9C98B" stroke="#1E2433" stroke-width="2"/>
-<text x="200" y="174" text-anchor="middle" fill="#1E2433" font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="24">王</text></svg>""",
+<g fill="none" stroke="#F1EEE6" stroke-width="1.2" opacity=".45"><rect x="40" y="51.1" width="320" height="197.8"/><path d="M237.8 51.1L237.8 248.9"/><path d="M237.8 173.3L360 173.3"/><path d="M284.5 173.3L284.5 248.9"/><path d="M237.8 202.2L284.5 202.2"/><path d="M266.6 173.3L266.6 202.2"/><path d="M266.6 191.2L284.5 191.2"/><path d="M273.4 191.2L273.4 202.2"/><path d="M266.6 195.4L273.4 195.4"/><path d="M270.8 191.2L270.8 195.4"/></g>
+<path d="M40 248.9A197.8 197.8 0 0 1 237.8 51.1A122.2 122.2 0 0 1 360 173.3A75.5 75.5 0 0 1 284.5 248.9A46.7 46.7 0 0 1 237.8 202.2A28.9 28.9 0 0 1 266.6 173.3A17.8 17.8 0 0 1 284.5 191.2A11 11 0 0 1 273.4 202.2A6.8 6.8 0 0 1 266.6 195.4A4.2 4.2 0 0 1 270.8 191.2" fill="none" stroke="#2E9E6B" stroke-width="3" stroke-linecap="round"/>
+<circle cx="270.8" cy="191.2" r="5" fill="#F5D66D"/>
+<text x="360" y="37.1" text-anchor="end" fill="#F1EEE6" font-family="Instrument Serif,serif" font-style="italic" font-size="26">φ 1.618</text></svg>""",
 }
 
 
