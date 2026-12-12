@@ -290,7 +290,9 @@ def home():
 <div class="chips" role="group" aria-label="サイトで絞りこむ" hidden>{chips}</div></div>
 <div class="in"><div class="feed" id="feed" aria-live="polite" data-feeds="{esc(json.dumps(feeds, ensure_ascii=False))}"><p class="feed-empty">読み込み中…</p></div></div>
 </section>"""
-    return page(SITE["name"], body, SITE["about"], "/", tail=HOME_JS, body_class="home")
+    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "alternateName": ["u-aim.com"], "url": SITE["url"] + "/"}
+    extra = f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>\n'
+    return page(SITE["name"], body, SITE["about"], "/", extra=extra, tail=HOME_JS, body_class="home")
 
 
 def text_page(title, inner, path, desc=""):
