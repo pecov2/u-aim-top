@@ -40,8 +40,8 @@ SITES = [
     dict(key="shogi", name="詰将棋", kicker="詰将棋・必至問題", en="Tsume Shogi",
          desc="1手詰から13手詰までの詰将棋388問と、必至問題105問。ブラウザで盤を動かして、そのまま解けます。",
          url="https://shogi.u-aim.com/", ac="#C23A20", bg="#F1ECE2", fg="#1B1814", feed=False),
-    dict(key="app", name="Apps", kicker="ブラウザで使うアプリ集", en="Small web apps",
-         desc="インストールなしで、ブラウザですぐ使える小さなアプリ集。詰将棋、マウス診断、手相など 40 本以上。",
+    dict(key="app", name="Apps", kicker="黄金比ツールとアプリ案内", en="Tools & app guide",
+         desc="画面に黄金比の図形を重ねる PHI OVERLAY(Windows ソフトとブラウザ拡張)。ほかのアプリは、テーマごとのサイトへの案内です。",
          url="https://app.u-aim.com/", ac="#2E9E6B", bg="#1E2433", fg="#F1EEE6", feed=False),
     dict(key="travel", name="Travel", kicker="旅行", en="Coming next",
          desc="準備中です。", url="", ac="#8A8A80", bg="#E6E2D8", fg="#121214", feed=False),
@@ -286,7 +286,7 @@ def home():
 <div class="mq" aria-hidden="true"><div class="mq-in">{marquee}{marquee}</div></div>
 <section class="sec mani" aria-label="U-AIM について"><div class="in mani-g"><p class="eyebrow"><span class="idx">(00)</span> About</p><p class="mani-t"><span class="sr">{esc(MANIFESTO)}</span><span aria-hidden="true">{"".join(f"<i>{esc(c)}</i>" for c in MANIFESTO)}</span></p></div></section>
 <section class="sec" id="sites" aria-labelledby="sites-t">
-<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(01)</span> Index</p><h2 class="sec-t" id="sites-t">Sites<em>&amp; apps</em></h2><p class="sec-d">読みものサイトが 3 つと、ブラウザで使えるアプリ集。それぞれのテーマを、ひとつずつ深く。</p></div>
+<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(01)</span> Index</p><h2 class="sec-t" id="sites-t">Sites<em>&amp; apps</em></h2><p class="sec-d">読みものサイトが 3 つと、詰将棋、ツールとアプリの案内。それぞれのテーマを、ひとつずつ深く。</p></div>
 <ol class="in index">{rows}</ol>
 <div class="peek" aria-hidden="true"></div>
 </section>
