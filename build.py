@@ -128,7 +128,9 @@ def page(title, body, desc, path, extra="", tail="", body_class=""):
 <meta property="og:image" content="{SITE['url']}/og.png">
 <meta property="og:site_name" content="U-AIM">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
@@ -334,12 +336,13 @@ PRIVACY = """<h2>基本方針</h2><p>個人情報の重要性を深く認識し�
 def redirect(to):
     u = esc(to)
     return (f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>移動しました</title>'
-            f'<link rel="canonical" href="{u}">'
+            f'<link rel="canonical" href="{u}"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml">'
             f'<meta http-equiv="refresh" content="0; url={u}"><script>location.replace({to!r}+location.hash)</script></head>'
             f'<body><p>このページは <a href="{u}">{u}</a> に移動しました。</p></body></html>')
 
 
 NOT_FOUND = """<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>ページが見つかりません｜U-AIM</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script>
 // WordPress 時代の URL(記事・画像)は aim.u-aim.com へ
 (function(){var p=location.pathname;
