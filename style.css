@@ -100,7 +100,7 @@ a.row-lang:hover,a.row-myon:hover{color:var(--ink)}
 .row-n{font-family:var(--en);font-weight:600;font-size:.85rem;color:var(--mut);font-variant-numeric:tabular-nums;transition:color .3s}
 a.row:hover .row-n{color:inherit}
 .row-t{font-family:var(--en);font-weight:700;font-size:clamp(1.9rem,3.7vw,3.3rem);white-space:nowrap;line-height:1;letter-spacing:-.035em;transition:transform .5s var(--ease)}
-.row-myon .row-t,.row-lang .row-t{font-family:var(--hd);font-weight:900;letter-spacing:-.04em}
+.row-myon .row-t,.row-lang .row-t,.row-shogi .row-t{font-family:var(--hd);font-weight:900;letter-spacing:-.04em}
 a.row:hover .row-t{transform:translateX(12px)}
 .row-k{display:flex;flex-direction:column;font-size:.9rem;font-weight:700;line-height:1.5}
 .row-en{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.15rem;opacity:.7}

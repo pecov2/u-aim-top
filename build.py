@@ -37,6 +37,9 @@ SITES = [
     dict(key="lang", name="ことばラボ", kicker="外国語の学び直し", en="Kotoba Lab",
          desc="英語・韓国語・中国語・スペイン語…。大人の学び直しのための、ことばの教科書。単語クイズや聞き取りパズルも。",
          url="https://lang.u-aim.com/", ac="#2F5BD3", bg="#FBF7EE", fg="#1E2433", feed=True),
+    dict(key="shogi", name="詰将棋", kicker="詰将棋・必至問題", en="Tsume Shogi",
+         desc="1手詰から13手詰までの詰将棋388問と、必至問題105問。ブラウザで盤を動かして、そのまま解けます。",
+         url="https://shogi.u-aim.com/", ac="#C23A20", bg="#F1ECE2", fg="#1B1814", feed=False),
     dict(key="app", name="Apps", kicker="ブラウザで使うアプリ集", en="Small web apps",
          desc="インストールなしで、ブラウザですぐ使える小さなアプリ集。詰将棋、マウス診断、手相など 40 本以上。",
          url="https://app.u-aim.com/", ac="#2E9E6B", bg="#1E2433", fg="#F1EEE6", feed=False),
@@ -81,6 +84,16 @@ ART = {
 <g font-family="sans-serif" font-weight="700" font-size="22"><circle cx="300" cy="66" r="26" fill="#D9465B"/><text x="300" y="74" text-anchor="middle" fill="#fff">가</text>
 <circle cx="356" cy="76" r="20" fill="#C8402B"/><text x="356" y="83" text-anchor="middle" fill="#fff" font-size="18">你</text>
 <circle cx="70" cy="240" r="22" fill="#E7B53C"/><text x="70" y="248" text-anchor="middle" fill="#1E2433" font-size="20">ñ</text></g></svg>""",
+    "shogi": """<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#F1ECE2"/>
+<rect x="104" y="64" width="192" height="192" fill="#E0B46E" stroke="#1B1814" stroke-width="2"/>
+<g stroke="#1B1814" stroke-width="1" opacity=".55">""" + "".join(f'<path d="M{110+i*20} 70v180M110 {70+i*20}h180"/>' for i in range(1, 9)) + """</g>
+<rect x="110" y="70" width="180" height="180" fill="none" stroke="#1B1814" stroke-width="1.5"/>
+<g font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="15" text-anchor="middle" fill="#1B1814">
+<path d="M200 92l8 3 2 16h-20l2-16z" fill="#F4E3BD" stroke="#1B1814" stroke-width="1" transform="rotate(180 200 101)"/><text x="200" y="106" transform="rotate(180 200 101)">玉</text>
+<path d="M200 112l8 3 2 16h-20l2-16z" fill="#F4E3BD" stroke="#1B1814" stroke-width="1"/><text x="200" y="127">金</text>
+<path d="M180 132l8 3 2 16h-20l2-16z" fill="#F4E3BD" stroke="#1B1814" stroke-width="1"/><text x="180" y="147">歩</text></g>
+<circle cx="324" cy="78" r="30" fill="#C23A20"/><text x="324" y="89" text-anchor="middle" fill="#F1ECE2" font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="30">詰</text>
+<text x="36" y="270" fill="#1B1814" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2" opacity=".7">388 + 105</text></svg>""",
     "app": """<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#1E2433"/>
 <g>""" + "".join(
         f'<rect x="{40+c*84}" y="{38+r*84}" width="72" height="72" rx="16" fill="{col}"/>'
