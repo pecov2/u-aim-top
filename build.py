@@ -40,6 +40,9 @@ SITES = [
     dict(key="shogi", name="詰将棋", kicker="詰将棋・必至問題", en="Tsume Shogi",
          desc="1手詰から13手詰までの詰将棋388問と、必至問題105問。ブラウザで盤を動かして、そのまま解けます。",
          url="https://shogi.u-aim.com/", ac="#C23A20", bg="#F1ECE2", fg="#1B1814", feed=False),
+    dict(key="anzan", name="フラッシュ暗算", kicker="フラッシュ暗算・そろばん", en="Flash Anzan",
+         desc="20級から二十段まで、検定の条件どおりに数字が出るフラッシュ暗算の練習。画面で使えるそろばんと見取り算も。",
+         url="https://anzan.u-aim.com/", ac="#D4432C", bg="#1B1C21", fg="#F4F1E9", feed=False),
     dict(key="app", name="Apps", kicker="黄金比ツールとアプリ案内", en="Tools & app guide",
          desc="画面に黄金比の図形を重ねる PHI OVERLAY(Windows ソフトとブラウザ拡張)。ほかのアプリは、テーマごとのサイトへの案内です。",
          url="https://app.u-aim.com/", ac="#2E9E6B", bg="#1E2433", fg="#F1EEE6", feed=False),
@@ -56,7 +59,7 @@ TUNER = dict(url="https://aim.u-aim.com/archives/2776/",
 MANIFESTO = "U-AIM は、好きなことを深く掘るための、小さなメディアの集まりです。FPS の設定、宇宙と神話、外国語、ブラウザのアプリ。テーマごとにサイトを分けて、毎日すこしずつ育てています。"
 
 # 一覧の帯に流れることば
-TOPICS = ["PC設定", "Ping", "宇宙", "神話", "英語", "韓国語", "詰将棋", "回線", "こころ", "中国語", "マウス感度", "星座"]
+TOPICS = ["PC設定", "Ping", "宇宙", "神話", "英語", "韓国語", "詰将棋", "フラッシュ暗算", "回線", "こころ", "中国語", "マウス感度", "星座"]
 
 FONTS = "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap"
 
@@ -94,6 +97,14 @@ ART = {
 <path d="M180 132l8 3 2 16h-20l2-16z" fill="#F4E3BD" stroke="#1B1814" stroke-width="1"/><text x="180" y="147">歩</text></g>
 <circle cx="324" cy="78" r="30" fill="#C23A20"/><text x="324" y="89" text-anchor="middle" fill="#F1ECE2" font-family="Zen Kaku Gothic New,serif" font-weight="900" font-size="30">詰</text>
 <text x="36" y="270" fill="#1B1814" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2" opacity=".7">388 + 105</text></svg>""",
+    "anzan": """<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#1B1C21"/>
+<text x="40" y="200" fill="#F4F1E9" font-family="Inter Tight,sans-serif" font-weight="800" font-size="150" letter-spacing="-4">857</text>
+<g transform="translate(318 40)"><rect x="-34" y="0" width="68" height="220" rx="8" fill="none" stroke="#F4F1E9" stroke-opacity=".25" stroke-width="2"/>
+<line x1="0" y1="8" x2="0" y2="212" stroke="#F4F1E9" stroke-opacity=".35" stroke-width="2"/><rect x="-34" y="64" width="68" height="6" fill="#F4F1E9" fill-opacity=".6"/>
+<path d="M-28 50L-12 38H12L28 50L12 62H-12Z" fill="#D4432C"/>
+<path d="M-28 84L-12 72H12L28 84L12 96H-12Z" fill="#D4432C"/><path d="M-28 110L-12 98H12L28 110L12 122H-12Z" fill="#D4432C"/>
+<path d="M-28 160L-12 148H12L28 160L12 172H-12Z" fill="#F4F1E9" fill-opacity=".3"/><path d="M-28 186L-12 174H12L28 186L12 198H-12Z" fill="#F4F1E9" fill-opacity=".3"/></g>
+<text x="40" y="250" fill="#F4F1E9" font-family="Inter Tight,sans-serif" font-weight="700" font-size="13" letter-spacing="2" opacity=".6">3桁 15口 1.5秒</text></svg>""",
     "app": """<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="#1E2433"/>
 <g fill="none" stroke="#F1EEE6" stroke-width="1.2" opacity=".45"><rect x="40" y="51.1" width="320" height="197.8"/><path d="M237.8 51.1L237.8 248.9"/><path d="M237.8 173.3L360 173.3"/><path d="M284.5 173.3L284.5 248.9"/><path d="M237.8 202.2L284.5 202.2"/><path d="M266.6 173.3L266.6 202.2"/><path d="M266.6 191.2L284.5 191.2"/><path d="M273.4 191.2L273.4 202.2"/><path d="M266.6 195.4L273.4 195.4"/><path d="M270.8 191.2L270.8 195.4"/></g>
 <path d="M40 248.9A197.8 197.8 0 0 1 237.8 51.1A122.2 122.2 0 0 1 360 173.3A75.5 75.5 0 0 1 284.5 248.9A46.7 46.7 0 0 1 237.8 202.2A28.9 28.9 0 0 1 266.6 173.3A17.8 17.8 0 0 1 284.5 191.2A11 11 0 0 1 273.4 202.2A6.8 6.8 0 0 1 266.6 195.4A4.2 4.2 0 0 1 270.8 191.2" fill="none" stroke="#2E9E6B" stroke-width="3" stroke-linecap="round"/>
@@ -284,7 +295,7 @@ def home():
 <div class="mq" aria-hidden="true"><div class="mq-in">{marquee}{marquee}</div></div>
 <section class="sec mani" aria-label="U-AIM について"><div class="in mani-g"><p class="eyebrow"><span class="idx">(00)</span> About</p><p class="mani-t"><span class="sr">{esc(MANIFESTO)}</span><span aria-hidden="true">{"".join(f"<i>{esc(c)}</i>" for c in MANIFESTO)}</span></p></div></section>
 <section class="sec" id="sites" aria-labelledby="sites-t">
-<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(01)</span> Index</p><h2 class="sec-t" id="sites-t">Sites<em>&amp; apps</em></h2><p class="sec-d">読みものサイトが 3 つと、詰将棋、ツールとアプリの案内。それぞれのテーマを、ひとつずつ深く。</p></div>
+<div class="in sec-h rv"><p class="eyebrow"><span class="idx">(01)</span> Index</p><h2 class="sec-t" id="sites-t">Sites<em>&amp; apps</em></h2><p class="sec-d">読みものサイトが 3 つと、詰将棋、フラッシュ暗算、ツールとアプリの案内。それぞれのテーマを、ひとつずつ深く。</p></div>
 <ol class="in index">{rows}</ol>
 <div class="peek" aria-hidden="true"></div>
 </section>
